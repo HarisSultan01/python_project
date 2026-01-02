@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>DOCX Formatter</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>DOCX Formatter</h1>
+
+        <form method="post" enctype="multipart/form-data">
+            <!-- Drag & Drop Upload -->
+            <label class="upload-card" for="docx-files">
+                <input type="file" name="docx" id="docx-files" required>
+                <p>Click or Drag & Drop DOCX Files Here</p>
+            </label>
+
+            <!-- Selected file display -->
+            <div id="selected-files"></div>
+
+            <button type="submit">Format & Download DOCX</button>
+        </form>
+
+        <div class="footer">
+            &copy; 2026 DOCX Formatter. All rights reserved.
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
